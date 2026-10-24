@@ -10,7 +10,7 @@ Det ovanliga efternamnet hämtas antingen från en handplockad lista eller byggs
 
 ## Funktioner
 
-- Tecknade porträtt av kvinnor, män och personer med könsneutrala namn. Porträtten ritas i webbläsaren.
+- Realistiskt renderade porträtt av kvinnor, män och personer med könsneutrala namn. Bilderna räknas fram i webbläsaren: ansikte, hals och kläder får en 3D-liknande yta med ljus, skuggor och ljusspridning i huden, och håret ritas strå för strå. Ingen bild föreställer en verklig person.
 - Namnskyltar i nyhetsstil, med ort när gästen är med på länk.
 - Intervjuläge med en gäst och debattläge med delad bild, två gäster och en debattfråga.
 - Tre efternamnsnivåer: Rimlig, SVT och Kulturredaktionen.
